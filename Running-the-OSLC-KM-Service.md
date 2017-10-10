@@ -1,5 +1,5 @@
-Execute the following command:
-
+* Go to the directory: oslc-km\trunk\apps\oslc-km-service
+* Execute the following command:
 `mvn -PjettyConfig jetty:run`
 
-Go to http://localhost:8080/oslc-km/
+* Browse to http://localhost:8080/oslc-km/
